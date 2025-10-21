@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">3153_login</string>
+    <string name="Log">Login</string>
+    <string name="Pass">Password</string>
+    <string name="daftar">Daftar</string>
+</resources>
